@@ -1,8 +1,8 @@
 * [Home](Home)
 * Buildings
-    * [Composter](Buildings/Composter)
-    * [Doggo Item Collector](Buildings/DoggoItemCollector)
-    * [Greenhouses](Buildings/Greenhouses)
+    * [Composter](Building_Composter)
+    * [Doggo Item Collector](Building_DoggoItemCollector)
+    * [Greenhouses](Building_Greenhouses)
 * Items
-    * [Crops](Items/Crops)
-    * [Misc](Items/Misc)
+    * [Crops](Item_Crops)
+    * [Misc](Item_Misc)
